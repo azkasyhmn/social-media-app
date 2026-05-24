@@ -1,0 +1,16 @@
+{
+    "syahman@gmail.com": {
+        "display_name": "Syahman",
+        "username": "azka",
+        "password": "123",
+        "bio": "Hello world",
+        "profile_pic": "uploads\/6a0a84bab882e.jpg"
+    },
+    "user1@gmail.com": {
+        "display_name": "User",
+        "username": "azka",
+        "password": "666",
+        "bio": "Hello",
+        "profile_pic": "uploads\/6a01b38a7a823.jpg"
+    }
+}

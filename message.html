@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <div class="mobile-container chat-page">
+    <header class="chat-header">
+        <a href="profile-user.html" class="back-btn">
+            <i data-lucide="chevron-left"></i>
+        </a>
+        <div class="header-user-info">
+            <div class="header-avatar" style="background-image: url('img/profile1.jpg');"></div>
+            <div class="header-text">
+                <h3 class="name">User</h3>
+                <span class="handle">User123</span>
+            </div>
+        </div>
+        <div class="header-actions">
+            <i data-lucide="phone"></i>
+            <i data-lucide="video"></i>
+        </div>
+    </header>
+
+    <main class="chat-area">
+        <div class="message-group sent">
+            <div class="message-content">
+                <span class="check-mark"><i data-lucide="check-check"></i></span>
+                <div class="bubble">Hello! Nice to meet you!</div>
+                <div class="avatar-mini" style="background-image: url('img/myprofile.jpg');"></div>
+            </div>
+            <span class="timestamp">Today, 12.00 AM</span>
+        </div>
+    </main>
+
+    <footer class="chat-input-bar">
+        <div class="input-wrapper">
+            <input type="text" placeholder="Type a message...">
+            <i data-lucide="smile"></i>
+            <i data-lucide="image"></i>
+        </div>
+        <button class="voice-btn">
+            <i data-lucide="mic"></i>
+        </button>
+    </footer>
+</div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
